@@ -14,7 +14,7 @@ A fully responsive landing page for PixelForge, a fictional photo editing SaaS p
 - Footer
 
 ## Live Demo
-[View Live](YOUR_GITHUB_PAGES_LINK_HERE)
+[View Live](https://bivushan-koirala.github.io/pixelforge-landing-page/)
 
 ## What I Learned
 - CSS Flexbox for navigation and hero layouts
